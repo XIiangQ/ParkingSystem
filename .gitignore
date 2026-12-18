@@ -1,0 +1,11 @@
+# 忽略 Visual Studio 缓存和编译输出
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+
+# 忽略本地用户设置
+*.cache
+*.pdb
